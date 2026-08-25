@@ -1,3 +1,5 @@
+
+
 # FlowBell
 
 ![Android](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)
@@ -204,7 +206,7 @@ Payloads use UUID identifiers, include device metadata, and mirror the structure
 
 ## 🛠️ Automation
 
-- GitHub Actions builds a clean release APK whenever a GitHub Release is published and attaches it to the release page.
+- GitHub Actions builds a clean, unsigned release APK whenever a GitHub Release is published and attaches it to the release page.
 - release-please opens choreographed PRs to bump `versionName`, collect changelog entries, and tag releases automatically once merged.
 - Both workflows live under `.github/workflows/` and run on `main` without manual intervention.
 
